@@ -1,6 +1,18 @@
 # Changelog
 
-The version scheme follows the other IFDD templates: `YY.MM.N`.
+The version scheme follows the other IFDD templates: `YY.MM.XY`, X is the
+variant (0 development/demo, 1 first production variant, …), Y the attempt;
+releases before 26.11.11 followed `YY.MM.N`.
+
+## [26.12.12] - 2026-12-13
+
+- Version aligned across all ifdd-de repositories (26.12.12).
+- Examples: `product` with `model_name`; descriptions of `product` and
+  `function` (rated and required values, `consumer`, `usedBy`);
+  `location` with `inZone` and `zoneHas`. As written by `ifdd-de/model`.
+- Version scheme in the texts: `YY.MM.XY` (before `YY.MM.N`).
+- Example `climate.ops.example.ifdd.de`: the bounds name their unit
+  (`qudt:hasUnit`, term `boundsUnit`), as written by `ifdd-de/model`.
 
 ## [26.12.11] - 2026-12-11
 
