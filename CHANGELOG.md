@@ -4,6 +4,15 @@ The version scheme follows the other IFDD templates: `YY.MM.XY`, X is the
 variant (0 development/demo, 1 first production variant, …), Y the attempt;
 releases before 26.11.11 followed `YY.MM.N`.
 
+## [26.12.13] - 2026-12-31
+
+- Version aligned across all ifdd-de repositories (26.12.13).
+- Examples: `origin` and the `c_*` terms are in the group "Origin and history"
+  (`sh:group`, `sh:PropertyGroup`), as written by `ifdd-de/model`; the UI shows
+  them in a section of their own. `climate.ops.example.ifdd.de` has no such
+  terms and is unchanged. An instance updated from an older release keeps its
+  examples (skip list).
+
 ## [26.12.12] - 2026-12-13
 
 - Version aligned across all ifdd-de repositories (26.12.12).
